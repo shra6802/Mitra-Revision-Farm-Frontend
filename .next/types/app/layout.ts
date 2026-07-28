@@ -1,4 +1,4 @@
-// File: C:\Users\sneha\OneDrive\Desktop\Mitra\mitra-dashboard\mitra-frontend\app\layout.tsx
+// File: C:\Users\ssc15\Desktop\Mitra-Revision-Farm\service-frontend\app\layout.tsx
 import * as entry from '../../../app/layout.js'
 import type { ResolvingMetadata, ResolvingViewport } from 'next/dist/lib/metadata/types/metadata-interface.js'
 

@@ -19,7 +19,7 @@ type NavItem  = { icon: React.ElementType; label: string; path?: string; childre
 
 // NAV ITEMS
 const navItems: NavItem[] = [
-  { icon: LayoutDashboard, label: "Dashboard", path: "/" },
+  { icon: LayoutDashboard, label: "Dashboard", path: "/dashboard" },
   { icon: Users, label: "Customer", path: "/customer" },
   { icon: Store, label: "Dealer", path: "/dealer" },
   { icon: Monitor, label: "Customer Machine", path: "/customer-machine" },

@@ -3,7 +3,7 @@
 import Sidebar from "@/components/Sidebar";
 import Header from "@/components/Header";
 
-import { useEffect } from "react";
+import { useEffect, Suspense } from "react";
 import { useRouter } from "next/navigation";
 import { getAuthToken } from "@/lib/api";
 
@@ -29,7 +29,9 @@ export default function DashboardLayout({
     >
       <Sidebar />
       <div className="flex flex-col flex-1 overflow-hidden">
-        <Header />
+        <Suspense fallback={<div className="h-16 bg-white border-b flex items-center px-6 text-sm text-gray-500 select-none">Loading header...</div>}>
+          <Header />
+        </Suspense>
         <main className="flex-1 overflow-y-auto">{children}</main>
       </div>
     </div>
